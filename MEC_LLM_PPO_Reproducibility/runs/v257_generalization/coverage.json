@@ -1,0 +1,73 @@
+{
+  "n_records": 300,
+  "expected_records": 300,
+  "conditions": [
+    "reference_control",
+    "unseen_joint_stress",
+    "channel_noise_x4",
+    "high_mobility",
+    "active_users_8",
+    "active_users_6"
+  ],
+  "methods": [
+    "LLM-PPO",
+    "Raw-PPO",
+    "Rule-PPO",
+    "LearnedEncoder-PPO",
+    "SAC"
+  ],
+  "train_seeds": [
+    42,
+    43
+  ],
+  "eval_seeds": [
+    1601,
+    1602,
+    1603,
+    1604,
+    1605
+  ],
+  "condition_definitions": {
+    "reference_control": {
+      "base_scene": "reference",
+      "description": "Unmodified 10-user reference; regression control",
+      "type": "in_distribution_control"
+    },
+    "unseen_joint_stress": {
+      "base_scene": "unseen_joint_stress",
+      "description": "Entirely held-out joint high uplink/compute workload and interference",
+      "type": "unseen_workload"
+    },
+    "channel_noise_x4": {
+      "base_scene": "reference",
+      "noise_multiplier": 4.0,
+      "description": "Reference workload with 4x baseline channel noise power density",
+      "type": "channel"
+    },
+    "high_mobility": {
+      "base_scene": "reference",
+      "min_speed": 8.0,
+      "max_speed": 15.0,
+      "description": "Reference workload with device speeds 8-15 m/s (base 1-5 m/s)",
+      "type": "mobility"
+    },
+    "active_users_8": {
+      "base_scene": "reference",
+      "active_users": 8,
+      "description": "8 users generating tasks within a fixed 10-device simulator",
+      "type": "active_user_count"
+    },
+    "active_users_6": {
+      "base_scene": "reference",
+      "active_users": 6,
+      "description": "6 users generating tasks within a fixed 10-device simulator",
+      "type": "active_user_count"
+    }
+  },
+  "limitations": [
+    "All scenarios synthetic, no external traces",
+    "Active user variations use fixed 10 physical device slots, not a different network input dimension",
+    "Independent training clusters count is two, not number of evaluation records",
+    "The held-out condition must not be used to select hyperparameters or checkpoints"
+  ]
+}

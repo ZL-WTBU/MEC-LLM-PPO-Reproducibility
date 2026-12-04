@@ -1,0 +1,11 @@
+﻿Head,Teacher label,Support,Seed 1 counts,Seed 2 counts
+Trend,decreasing,36 / 10,"6, 0, 4, 0","7, 0, 3, 0"
+Trend,stable,715 / 125,"2, 108, 15, 0","2, 110, 13, 0"
+Trend,increasing,179 / 44,"0, 2, 42, 0","0, 2, 42, 0"
+Trend,unknown,30 / 12,"0, 0, 0, 12","0, 0, 0, 12"
+Bottleneck,communication,258 / 31,"3, 2, 0, 26, 0, 0","3, 2, 0, 26, 0, 0"
+Bottleneck,local computation,369 / 94,"0, 93, 0, 1, 0, 0","0, 92, 0, 2, 0, 0"
+Bottleneck,edge computation,0 / 0,"0, 0, 0, 0, 0, 0","0, 0, 0, 0, 0, 0"
+Bottleneck,mixed,303 / 54,"1, 13, 0, 40, 0, 0","1, 10, 0, 43, 0, 0"
+Bottleneck,none,30 / 12,"0, 0, 0, 0, 12, 0","0, 0, 0, 0, 12, 0"
+Bottleneck,unknown,0 / 0,"0, 0, 0, 0, 0, 0","0, 0, 0, 0, 0, 0"

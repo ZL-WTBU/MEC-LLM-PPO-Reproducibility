@@ -1,0 +1,193 @@
+{
+  "status": "UNLABELED simulation states; not teacher API responses or ground-truth bottleneck labels",
+  "sampling_schema": "mec-multiscenario-unlabeled-states-v2.2-1",
+  "total_generated": 3600,
+  "total_selected": 200,
+  "parameters": {
+    "steps_per_trajectory": 500,
+    "stride": 10,
+    "teacher_reference_capacities_frozen": {
+      "NUM_USERS": 10,
+      "TIME_SLOT": 0.1,
+      "TOTAL_BANDWIDTH": 20000000.0,
+      "EDGE_CPU_CAPACITY": 20000000000.0,
+      "LOCAL_CPU_MIN": 500000000.0,
+      "LOCAL_CPU_MAX": 1500000000.0
+    }
+  },
+  "seeds_by_split": {
+    "train": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "validation": [
+      201,
+      202
+    ],
+    "test": [
+      301,
+      302
+    ]
+  },
+  "selected_by_split": {
+    "test": 30,
+    "train": 140,
+    "validation": 30
+  },
+  "selected_by_scenario": {
+    "baseline": 25,
+    "burst_and_recovery": 26,
+    "coupled_constraints": 25,
+    "edge_compute_constrained": 26,
+    "light_resources": 22,
+    "local_compute_constrained": 26,
+    "residual_backlog": 26,
+    "uplink_constrained": 24
+  },
+  "selected_by_proxy_stratum": {
+    "communication_proxy_dominant": 55,
+    "coupled_proxy": 22,
+    "edge_proxy_dominant": 21,
+    "local_proxy_dominant": 48,
+    "low_pressure": 23,
+    "nearly_empty": 31
+  },
+  "selected_by_trend_reference": {
+    "decreasing": 59,
+    "increasing": 61,
+    "stable": 62,
+    "unknown": 18
+  },
+  "selected_by_load_stage": {
+    "stage1": 47,
+    "stage2": 40,
+    "stage3": 39,
+    "stage4": 37,
+    "stage5": 37
+  },
+  "full_pool_by_proxy_stratum": {
+    "communication_proxy_dominant": 1299,
+    "coupled_proxy": 132,
+    "edge_proxy_dominant": 395,
+    "local_proxy_dominant": 903,
+    "low_pressure": 84,
+    "nearly_empty": 787
+  },
+  "full_pool_by_trend_reference": {
+    "decreasing": 331,
+    "increasing": 580,
+    "stable": 2110,
+    "unknown": 579
+  },
+  "scenarios": [
+    {
+      "name": "baseline",
+      "purpose": "Reference stochastic traffic and resource control",
+      "policy": "random",
+      "overrides": {}
+    },
+    {
+      "name": "uplink_constrained",
+      "purpose": "Radio-impaired, data-heavy offloading",
+      "policy": "offload_heavy",
+      "overrides": {
+        "NOISE_DENSITY": 5e-17,
+        "MIN_TASK_DATA": 1500000.0,
+        "MAX_TASK_DATA": 3000000.0,
+        "MIN_TASK_CYCLES": 400000000.0,
+        "MAX_TASK_CYCLES": 900000000.0
+      }
+    },
+    {
+      "name": "local_compute_constrained",
+      "purpose": "CPU-intensive local task processing",
+      "policy": "all_local",
+      "overrides": {
+        "MIN_TASK_CYCLES": 800000000.0,
+        "MAX_TASK_CYCLES": 1400000000.0
+      }
+    },
+    {
+      "name": "edge_compute_constrained",
+      "purpose": "Small-data CPU-heavy tasks with edge offloading",
+      "policy": "all_edge",
+      "overrides": {
+        "MIN_TASK_DATA": 50000.0,
+        "MAX_TASK_DATA": 180000.0,
+        "MIN_TASK_CYCLES": 900000000.0,
+        "MAX_TASK_CYCLES": 1700000000.0,
+        "NOISE_DENSITY": 3e-18,
+        "ARRIVAL_LOW": 0.12,
+        "ARRIVAL_NORMAL": 0.28
+      }
+    },
+    {
+      "name": "coupled_constraints",
+      "purpose": "Simultaneous local, edge and wireless pressure",
+      "policy": "partial",
+      "overrides": {
+        "MIN_TASK_DATA": 300000.0,
+        "MAX_TASK_DATA": 800000.0,
+        "MIN_TASK_CYCLES": 800000000.0,
+        "MAX_TASK_CYCLES": 1600000000.0,
+        "ARRIVAL_LOW": 0.15,
+        "ARRIVAL_NORMAL": 0.3
+      }
+    },
+    {
+      "name": "light_resources",
+      "purpose": "Task arrivals sparse relative to physical capacity",
+      "policy": "partial",
+      "overrides": {
+        "MIN_TASK_DATA": 200000.0,
+        "MAX_TASK_DATA": 500000.0,
+        "MIN_TASK_CYCLES": 100000000.0,
+        "MAX_TASK_CYCLES": 250000000.0,
+        "ARRIVAL_LOW": 0.01,
+        "ARRIVAL_NORMAL": 0.03,
+        "ARRIVAL_HIGH": 0.08
+      }
+    },
+    {
+      "name": "burst_and_recovery",
+      "purpose": "Early burst followed by an extended drain period",
+      "policy": "partial",
+      "overrides": {
+        "LOAD_STAGE_1": 40,
+        "LOAD_STAGE_2": 80,
+        "LOAD_STAGE_3": 190,
+        "LOAD_STAGE_4": 440,
+        "ARRIVAL_LOW": 0.01,
+        "ARRIVAL_NORMAL": 0.08,
+        "MIN_TASK_DATA": 400000.0,
+        "MAX_TASK_DATA": 1000000.0,
+        "MIN_TASK_CYCLES": 300000000.0,
+        "MAX_TASK_CYCLES": 600000000.0
+      }
+    },
+    {
+      "name": "residual_backlog",
+      "purpose": "Low current arrivals after an earlier high-load period",
+      "policy": "offload_heavy",
+      "overrides": {
+        "LOAD_STAGE_1": 50,
+        "LOAD_STAGE_2": 80,
+        "LOAD_STAGE_3": 210,
+        "LOAD_STAGE_4": 440,
+        "ARRIVAL_LOW": 0.03,
+        "ARRIVAL_NORMAL": 0.12,
+        "MIN_TASK_DATA": 1200000.0,
+        "MAX_TASK_DATA": 2200000.0,
+        "NOISE_DENSITY": 2e-17
+      }
+    }
+  ],
+  "warnings": [],
+  "file_sha256": {
+    "all_states": "0a1faa8244ffbd3fcee177f014c8c41e8ea57f8ca415c98602757440d6844cd2",
+    "candidate_states_200": "6fc90d8623764e367854fc767d762f517eebb5255ee0d9988c15b9c2ec95fbc1"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "results": [],
+  "labels_train": 960,
+  "labels_validation": 191,
+  "teacher_models": [
+    "qwen3.7-max",
+    "qwen3.8-flash",
+    "qwen3.8-max"
+  ],
+  "warning": "Teacher imitation is not downstream reward evidence."
+}

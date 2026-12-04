@@ -1,0 +1,27 @@
+{
+  "valid_label_total": 1151,
+  "counts_by_split": {
+    "train": 960,
+    "validation": 191
+  },
+  "counts_by_model": {
+    "qwen3.8-max": 500,
+    "qwen3.7-max": 460,
+    "qwen3.8-flash": 191
+  },
+  "counts_by_split_and_model": {
+    "train:qwen3.7-max": 460,
+    "train:qwen3.8-max": 500,
+    "validation:qwen3.8-flash": 191
+  },
+  "counts_by_file": {
+    "qwen_labels_v254.jsonl": 500,
+    "qwen_labels_qwen37max.jsonl": 460,
+    "qwen_labels_qwen38flash.jsonl": 191
+  },
+  "prompt_version": "mec-semantic-teacher-v2.2-2-physics",
+  "feature_version": "mec-semantic-features-v2.2-1",
+  "input_dimensions": 99,
+  "test_split_read_as_labels": false,
+  "data_caveat": "Train labels from Max teacher models and validation labels from Flash teacher. Validation measures imitation under a teacher change, not an isolated generalization estimate."
+}

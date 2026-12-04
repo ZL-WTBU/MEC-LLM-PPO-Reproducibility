@@ -1,0 +1,9 @@
+{
+  "currency": "CNY",
+  "models": {
+    "qwen3.8-max": {"input_per_million_tokens": 0, "output_per_million_tokens": 0},
+    "qwen3.7-max": {"input_per_million_tokens": 0, "output_per_million_tokens": 0},
+    "qwen3.8-flash": {"input_per_million_tokens": 0, "output_per_million_tokens": 0}
+  },
+  "warning": "示例中0不是实际价格。只有核对供应商真实账单或合同单价后，才能填写并用于论文成本计算。"
+}

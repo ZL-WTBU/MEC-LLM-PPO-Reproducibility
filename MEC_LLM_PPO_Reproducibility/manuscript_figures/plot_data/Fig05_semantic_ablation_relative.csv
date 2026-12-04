@@ -1,0 +1,13 @@
+scenario,scenario_label,method,raw_completion_pct,method_completion_pct,absolute_change_pp,relative_change_pct,sd_of_per_train_relative_pct,training_runs,matched_train_seeds
+compute_inference_surge,Compute surge,LLM-PPO,21.8924303852,23.0093062247,1.1168758395,5.1016530364,9.4948793688,5,42 43 44 45 46
+compute_inference_surge,Compute surge,RuleStudent-PPO,21.8924303852,21.6588570232,-0.2335733620,-1.0669138048,5.8478361879,5,42 43 44 45 46
+compute_inference_surge,Compute surge,Rule-PPO,21.8924303852,21.9083313933,0.0159010081,0.0726324479,3.1171587877,5,42 43 44 45 46
+compute_inference_surge,Compute surge,LearnedEncoder-PPO,21.8372981022,20.9372810683,-0.9000170340,-4.1214669954,0.7408550169,2,42 43
+rush_double_peak,Double-peak surge,LLM-PPO,35.7171096215,36.8543513730,1.1372417515,3.1840251451,6.2827415110,5,42 43 44 45 46
+rush_double_peak,Double-peak surge,RuleStudent-PPO,35.7171096215,35.3355375262,-0.3815720953,-1.0683173957,4.6377476590,5,42 43 44 45 46
+rush_double_peak,Double-peak surge,Rule-PPO,35.7171096215,35.8876748682,0.1705652467,0.4775449315,2.5656843218,5,42 43 44 45 46
+rush_double_peak,Double-peak surge,LearnedEncoder-PPO,35.8935240037,34.5072485206,-1.3862754831,-3.8621882961,0.2583282715,2,42 43
+flash_crowd_recovery,Flash-crowd recovery,LLM-PPO,49.7721963371,51.2436957654,1.4714994283,2.9564687449,5.2035142362,5,42 43 44 45 46
+flash_crowd_recovery,Flash-crowd recovery,RuleStudent-PPO,49.7721963371,49.3919758439,-0.3802204932,-0.7639214685,3.9512990841,5,42 43 44 45 46
+flash_crowd_recovery,Flash-crowd recovery,Rule-PPO,49.7721963371,50.2676774616,0.4954811246,0.9954978101,2.9314965459,5,42 43 44 45 46
+flash_crowd_recovery,Flash-crowd recovery,LearnedEncoder-PPO,50.0540541417,48.3124824135,-1.7415717283,-3.4793819564,0.2409331298,2,42 43

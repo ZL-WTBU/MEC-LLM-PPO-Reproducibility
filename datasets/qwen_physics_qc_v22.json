@@ -1,0 +1,516 @@
+{
+  "interpretation": "heuristic physical consistency screen; NOT ground truth, performance proof, or automatic label correction",
+  "states_path": "datasets/physics_probe_states_v22.jsonl",
+  "labels_path": "datasets/real_llm_labels_qwen_physics_v22.jsonl",
+  "counts": {
+    "audited": 18,
+    "with_warnings": 0,
+    "warnings_by_code": {}
+  },
+  "rows": [
+    {
+      "sample_id": "run42_step0050",
+      "label": {
+        "congestion_score": 0.72,
+        "communication_pressure": 0.82,
+        "computation_pressure": 0.35,
+        "load_trend": "increasing",
+        "bottleneck_type": "communication"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 0.121026,
+        "mean_uplink_pending_workload_Gcycles_per_user": 0.412879,
+        "mean_edge_queue_Gcycles_per_user": 0.025703,
+        "mean_total_pending_Gcycles_per_user": 0.559608,
+        "mean_uplink_queue_MB_per_user": 0.998682,
+        "mean_uplink_rate_MB_per_s_per_user": 0.931834,
+        "uplink_clearance_proxy_s_ratio_of_means": 1.071739,
+        "local_clearance_reference_range_s": [
+          0.080684,
+          0.242053
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.012851,
+        "recent_pending_workload_relative_change": 0.244693,
+        "recent_pending_workload_trend_10pct_reference": "increasing"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run42_step0150",
+      "label": {
+        "congestion_score": 0.82,
+        "communication_pressure": 0.88,
+        "computation_pressure": 0.45,
+        "load_trend": "increasing",
+        "bottleneck_type": "mixed"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 0.269325,
+        "mean_uplink_pending_workload_Gcycles_per_user": 1.321483,
+        "mean_edge_queue_Gcycles_per_user": 0.050801,
+        "mean_total_pending_Gcycles_per_user": 1.641609,
+        "mean_uplink_queue_MB_per_user": 3.231109,
+        "mean_uplink_rate_MB_per_s_per_user": 1.075848,
+        "uplink_clearance_proxy_s_ratio_of_means": 3.003313,
+        "local_clearance_reference_range_s": [
+          0.17955,
+          0.538649
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.025401,
+        "recent_pending_workload_relative_change": 0.17721,
+        "recent_pending_workload_trend_10pct_reference": "increasing"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run42_step0250",
+      "label": {
+        "congestion_score": 0.85,
+        "communication_pressure": 0.9,
+        "computation_pressure": 0.6,
+        "load_trend": "increasing",
+        "bottleneck_type": "communication"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 1.688507,
+        "mean_uplink_pending_workload_Gcycles_per_user": 6.724732,
+        "mean_edge_queue_Gcycles_per_user": 0.179004,
+        "mean_total_pending_Gcycles_per_user": 8.592242,
+        "mean_uplink_queue_MB_per_user": 16.939949,
+        "mean_uplink_rate_MB_per_s_per_user": 1.115279,
+        "uplink_clearance_proxy_s_ratio_of_means": 15.188975,
+        "local_clearance_reference_range_s": [
+          1.125671,
+          3.377013
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.089502,
+        "recent_pending_workload_relative_change": 0.1046,
+        "recent_pending_workload_trend_10pct_reference": "increasing"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run43_step0300",
+      "label": {
+        "congestion_score": 0.85,
+        "communication_pressure": 0.95,
+        "computation_pressure": 0.7,
+        "load_trend": "stable",
+        "bottleneck_type": "mixed"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 4.049232,
+        "mean_uplink_pending_workload_Gcycles_per_user": 10.190779,
+        "mean_edge_queue_Gcycles_per_user": 0.041561,
+        "mean_total_pending_Gcycles_per_user": 14.281572,
+        "mean_uplink_queue_MB_per_user": 25.15683,
+        "mean_uplink_rate_MB_per_s_per_user": 0.66367,
+        "uplink_clearance_proxy_s_ratio_of_means": 37.905648,
+        "local_clearance_reference_range_s": [
+          2.699488,
+          8.098463
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.020781,
+        "recent_pending_workload_relative_change": 0.036269,
+        "recent_pending_workload_trend_10pct_reference": "stable"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run43_step0450",
+      "label": {
+        "congestion_score": 0.92,
+        "communication_pressure": 0.95,
+        "computation_pressure": 0.65,
+        "load_trend": "stable",
+        "bottleneck_type": "communication"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 0.875548,
+        "mean_uplink_pending_workload_Gcycles_per_user": 10.174926,
+        "mean_edge_queue_Gcycles_per_user": 0.055536,
+        "mean_total_pending_Gcycles_per_user": 11.10601,
+        "mean_uplink_queue_MB_per_user": 23.759175,
+        "mean_uplink_rate_MB_per_s_per_user": 0.727809,
+        "uplink_clearance_proxy_s_ratio_of_means": 32.644792,
+        "local_clearance_reference_range_s": [
+          0.583698,
+          1.751095
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.027768,
+        "recent_pending_workload_relative_change": 0.016222,
+        "recent_pending_workload_trend_10pct_reference": "stable"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run43_step0200",
+      "label": {
+        "congestion_score": 0.82,
+        "communication_pressure": 0.88,
+        "computation_pressure": 0.35,
+        "load_trend": "stable",
+        "bottleneck_type": "communication"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 0.164222,
+        "mean_uplink_pending_workload_Gcycles_per_user": 1.736882,
+        "mean_edge_queue_Gcycles_per_user": 0.053331,
+        "mean_total_pending_Gcycles_per_user": 1.954434,
+        "mean_uplink_queue_MB_per_user": 4.729841,
+        "mean_uplink_rate_MB_per_s_per_user": 0.95053,
+        "uplink_clearance_proxy_s_ratio_of_means": 4.976007,
+        "local_clearance_reference_range_s": [
+          0.109481,
+          0.328444
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.026665,
+        "recent_pending_workload_relative_change": 0.058711,
+        "recent_pending_workload_trend_10pct_reference": "stable"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run44_step0390",
+      "label": {
+        "congestion_score": 0.85,
+        "communication_pressure": 0.95,
+        "computation_pressure": 0.35,
+        "load_trend": "stable",
+        "bottleneck_type": "communication"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 0.694037,
+        "mean_uplink_pending_workload_Gcycles_per_user": 10.18057,
+        "mean_edge_queue_Gcycles_per_user": 0.064007,
+        "mean_total_pending_Gcycles_per_user": 10.938615,
+        "mean_uplink_queue_MB_per_user": 25.879374,
+        "mean_uplink_rate_MB_per_s_per_user": 1.340199,
+        "uplink_clearance_proxy_s_ratio_of_means": 19.310103,
+        "local_clearance_reference_range_s": [
+          0.462691,
+          1.388074
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.032004,
+        "recent_pending_workload_relative_change": -0.021163,
+        "recent_pending_workload_trend_10pct_reference": "stable"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run42_step0100",
+      "label": {
+        "congestion_score": 0.6,
+        "communication_pressure": 0.75,
+        "computation_pressure": 0.25,
+        "load_trend": "stable",
+        "bottleneck_type": "communication"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 0.023708,
+        "mean_uplink_pending_workload_Gcycles_per_user": 0.484803,
+        "mean_edge_queue_Gcycles_per_user": 0.09011,
+        "mean_total_pending_Gcycles_per_user": 0.598621,
+        "mean_uplink_queue_MB_per_user": 1.063414,
+        "mean_uplink_rate_MB_per_s_per_user": 2.016758,
+        "uplink_clearance_proxy_s_ratio_of_means": 0.527289,
+        "local_clearance_reference_range_s": [
+          0.015805,
+          0.047416
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.045055,
+        "recent_pending_workload_relative_change": 0.05332,
+        "recent_pending_workload_trend_10pct_reference": "stable"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run44_step0260",
+      "label": {
+        "congestion_score": 0.92,
+        "communication_pressure": 0.95,
+        "computation_pressure": 0.78,
+        "load_trend": "stable",
+        "bottleneck_type": "mixed"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 2.353406,
+        "mean_uplink_pending_workload_Gcycles_per_user": 7.441166,
+        "mean_edge_queue_Gcycles_per_user": 0.013673,
+        "mean_total_pending_Gcycles_per_user": 9.808245,
+        "mean_uplink_queue_MB_per_user": 18.537472,
+        "mean_uplink_rate_MB_per_s_per_user": 0.50948,
+        "uplink_clearance_proxy_s_ratio_of_means": 36.385117,
+        "local_clearance_reference_range_s": [
+          1.568937,
+          4.706811
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.006836,
+        "recent_pending_workload_relative_change": 0.050575,
+        "recent_pending_workload_trend_10pct_reference": "stable"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run42_step0300",
+      "label": {
+        "congestion_score": 0.85,
+        "communication_pressure": 0.95,
+        "computation_pressure": 0.7,
+        "load_trend": "stable",
+        "bottleneck_type": "communication"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 2.414661,
+        "mean_uplink_pending_workload_Gcycles_per_user": 10.090614,
+        "mean_edge_queue_Gcycles_per_user": 0.093544,
+        "mean_total_pending_Gcycles_per_user": 12.598819,
+        "mean_uplink_queue_MB_per_user": 24.577515,
+        "mean_uplink_rate_MB_per_s_per_user": 1.451319,
+        "uplink_clearance_proxy_s_ratio_of_means": 16.934611,
+        "local_clearance_reference_range_s": [
+          1.609774,
+          4.829322
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.046772,
+        "recent_pending_workload_relative_change": 0.032201,
+        "recent_pending_workload_trend_10pct_reference": "stable"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run42_step0470",
+      "label": {
+        "congestion_score": 0.85,
+        "communication_pressure": 0.9,
+        "computation_pressure": 0.45,
+        "load_trend": "stable",
+        "bottleneck_type": "communication"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 0.646545,
+        "mean_uplink_pending_workload_Gcycles_per_user": 8.052924,
+        "mean_edge_queue_Gcycles_per_user": 0.071132,
+        "mean_total_pending_Gcycles_per_user": 8.770601,
+        "mean_uplink_queue_MB_per_user": 18.345038,
+        "mean_uplink_rate_MB_per_s_per_user": 1.460441,
+        "uplink_clearance_proxy_s_ratio_of_means": 12.561303,
+        "local_clearance_reference_range_s": [
+          0.43103,
+          1.29309
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.035566,
+        "recent_pending_workload_relative_change": -0.00355,
+        "recent_pending_workload_trend_10pct_reference": "stable"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run43_step0290",
+      "label": {
+        "congestion_score": 0.85,
+        "communication_pressure": 0.9,
+        "computation_pressure": 0.7,
+        "load_trend": "stable",
+        "bottleneck_type": "mixed"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 3.719926,
+        "mean_uplink_pending_workload_Gcycles_per_user": 9.238382,
+        "mean_edge_queue_Gcycles_per_user": 0.080387,
+        "mean_total_pending_Gcycles_per_user": 13.038695,
+        "mean_uplink_queue_MB_per_user": 22.700161,
+        "mean_uplink_rate_MB_per_s_per_user": 1.19048,
+        "uplink_clearance_proxy_s_ratio_of_means": 19.068078,
+        "local_clearance_reference_range_s": [
+          2.479951,
+          7.439852
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.040193,
+        "recent_pending_workload_relative_change": 0.061873,
+        "recent_pending_workload_trend_10pct_reference": "stable"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run44_step0360",
+      "label": {
+        "congestion_score": 0.95,
+        "communication_pressure": 0.95,
+        "computation_pressure": 0.65,
+        "load_trend": "stable",
+        "bottleneck_type": "communication"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 1.516047,
+        "mean_uplink_pending_workload_Gcycles_per_user": 10.587036,
+        "mean_edge_queue_Gcycles_per_user": 0.026724,
+        "mean_total_pending_Gcycles_per_user": 12.129807,
+        "mean_uplink_queue_MB_per_user": 26.589995,
+        "mean_uplink_rate_MB_per_s_per_user": 0.790756,
+        "uplink_clearance_proxy_s_ratio_of_means": 33.626047,
+        "local_clearance_reference_range_s": [
+          1.010698,
+          3.032094
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.013362,
+        "recent_pending_workload_relative_change": -0.007921,
+        "recent_pending_workload_trend_10pct_reference": "stable"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run44_step0100",
+      "label": {
+        "congestion_score": 0.75,
+        "communication_pressure": 0.85,
+        "computation_pressure": 0.15,
+        "load_trend": "increasing",
+        "bottleneck_type": "communication"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 0.068404,
+        "mean_uplink_pending_workload_Gcycles_per_user": 0.417526,
+        "mean_edge_queue_Gcycles_per_user": 0.026078,
+        "mean_total_pending_Gcycles_per_user": 0.512008,
+        "mean_uplink_queue_MB_per_user": 0.889802,
+        "mean_uplink_rate_MB_per_s_per_user": 0.971314,
+        "uplink_clearance_proxy_s_ratio_of_means": 0.916081,
+        "local_clearance_reference_range_s": [
+          0.045603,
+          0.136808
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.013039,
+        "recent_pending_workload_relative_change": 0.148154,
+        "recent_pending_workload_trend_10pct_reference": "increasing"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run42_step0210",
+      "label": {
+        "congestion_score": 0.85,
+        "communication_pressure": 0.9,
+        "computation_pressure": 0.6,
+        "load_trend": "increasing",
+        "bottleneck_type": "communication"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 0.728551,
+        "mean_uplink_pending_workload_Gcycles_per_user": 3.06765,
+        "mean_edge_queue_Gcycles_per_user": 0.092847,
+        "mean_total_pending_Gcycles_per_user": 3.889047,
+        "mean_uplink_queue_MB_per_user": 7.768803,
+        "mean_uplink_rate_MB_per_s_per_user": 1.20587,
+        "uplink_clearance_proxy_s_ratio_of_means": 6.442488,
+        "local_clearance_reference_range_s": [
+          0.485701,
+          1.457102
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.046423,
+        "recent_pending_workload_relative_change": 0.291748,
+        "recent_pending_workload_trend_10pct_reference": "increasing"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run43_step0060",
+      "label": {
+        "congestion_score": 0.45,
+        "communication_pressure": 0.5,
+        "computation_pressure": 0.35,
+        "load_trend": "stable",
+        "bottleneck_type": "mixed"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 0.212719,
+        "mean_uplink_pending_workload_Gcycles_per_user": 0.304272,
+        "mean_edge_queue_Gcycles_per_user": 0.050069,
+        "mean_total_pending_Gcycles_per_user": 0.56706,
+        "mean_uplink_queue_MB_per_user": 0.670627,
+        "mean_uplink_rate_MB_per_s_per_user": 1.786307,
+        "uplink_clearance_proxy_s_ratio_of_means": 0.375427,
+        "local_clearance_reference_range_s": [
+          0.141813,
+          0.425438
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.025034,
+        "recent_pending_workload_relative_change": -0.023215,
+        "recent_pending_workload_trend_10pct_reference": "stable"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run44_step0440",
+      "label": {
+        "congestion_score": 0.92,
+        "communication_pressure": 0.95,
+        "computation_pressure": 0.35,
+        "load_trend": "stable",
+        "bottleneck_type": "communication"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 0.42511,
+        "mean_uplink_pending_workload_Gcycles_per_user": 10.716136,
+        "mean_edge_queue_Gcycles_per_user": 0.036936,
+        "mean_total_pending_Gcycles_per_user": 11.178181,
+        "mean_uplink_queue_MB_per_user": 27.320632,
+        "mean_uplink_rate_MB_per_s_per_user": 1.065041,
+        "uplink_clearance_proxy_s_ratio_of_means": 25.652186,
+        "local_clearance_reference_range_s": [
+          0.283406,
+          0.850219
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.018468,
+        "recent_pending_workload_relative_change": -0.003338,
+        "recent_pending_workload_trend_10pct_reference": "stable"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run43_step0220",
+      "label": {
+        "congestion_score": 0.85,
+        "communication_pressure": 0.95,
+        "computation_pressure": 0.45,
+        "load_trend": "increasing",
+        "bottleneck_type": "communication"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 0.956889,
+        "mean_uplink_pending_workload_Gcycles_per_user": 3.166162,
+        "mean_edge_queue_Gcycles_per_user": 0.095008,
+        "mean_total_pending_Gcycles_per_user": 4.218059,
+        "mean_uplink_queue_MB_per_user": 9.163581,
+        "mean_uplink_rate_MB_per_s_per_user": 0.667141,
+        "uplink_clearance_proxy_s_ratio_of_means": 13.735598,
+        "local_clearance_reference_range_s": [
+          0.637926,
+          1.913777
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.047504,
+        "recent_pending_workload_relative_change": 0.155222,
+        "recent_pending_workload_trend_10pct_reference": "increasing"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    }
+  ]
+}

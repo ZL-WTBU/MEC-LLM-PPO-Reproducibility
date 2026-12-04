@@ -1,0 +1,8 @@
+{
+  "teacher_audit": true,
+  "online_benchmark": true,
+  "checkpoint_mtime_audit": true,
+  "billing_pricing_provided": false,
+  "no_api_requests": true,
+  "no_policy_training": true
+}

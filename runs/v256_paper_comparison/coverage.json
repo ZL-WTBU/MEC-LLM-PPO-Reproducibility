@@ -1,0 +1,30 @@
+{
+  "methods": [
+    "LLM-PPO",
+    "Raw-PPO",
+    "SimpleFeature-PPO",
+    "LearnedEncoder-PPO",
+    "SAC"
+  ],
+  "scenarios": [
+    "bottleneck_switch",
+    "compute_inference_surge",
+    "flash_crowd_recovery",
+    "reference",
+    "rush_double_peak",
+    "uplink_video_surge"
+  ],
+  "train_seeds": [
+    42,
+    43
+  ],
+  "eval_seeds": [
+    1601,
+    1602,
+    1603,
+    1604,
+    1605
+  ],
+  "comparison_scope": "Real matched evaluations; no synthetic performance numbers",
+  "status": "descriptive summaries only"
+}

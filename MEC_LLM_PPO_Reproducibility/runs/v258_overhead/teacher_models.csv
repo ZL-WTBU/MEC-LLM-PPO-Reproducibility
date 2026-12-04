@@ -1,0 +1,4 @@
+﻿model,valid_calls,input_tokens,output_tokens,total_tokens,latency_total_s,latency_mean_s,latency_median_s,latency_p95_s
+qwen3.8-max,500,1039717,20034,1059751,798.346941,1.596694,1.556314,1.872908
+qwen3.7-max,460,972888,28801,1001689,831.536143,1.807687,1.783555,2.075485
+qwen3.8-flash,191,394233,11807,406040,247.605078,1.296362,1.273123,1.714255

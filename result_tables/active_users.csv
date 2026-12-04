@@ -1,0 +1,6 @@
+﻿Method,6 Active Users (%),8 Active Users (%)
+LLM-PPO,79.54 ± 1.62,79.34 ± 0.75
+Raw-PPO,78.01 ± 0.10,78.28 ± 0.57
+Rule-PPO,75.47 ± 0.13,76.62 ± 0.44
+LearnedEncoder-PPO,75.68 ± 0.16,76.48 ± 0.56
+SAC,81.02 ± 2.71,80.68 ± 0.60

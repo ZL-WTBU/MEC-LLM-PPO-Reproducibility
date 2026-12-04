@@ -1,0 +1,46 @@
+{
+  "mode": "learned112",
+  "algorithm": "PPO",
+  "seed": 43,
+  "timesteps": 512000,
+  "physical_input_dim": 99,
+  "learned_feature_dim": 13,
+  "combined_features_dim": 112,
+  "encoder": "MLP(99,64,13)+sigmoid trained jointly with PPO",
+  "teacher_labels_used": false,
+  "llm_api_calls": 0,
+  "training_scenarios": [
+    "reference",
+    "rush_double_peak",
+    "uplink_video_surge",
+    "compute_inference_surge",
+    "bottleneck_switch",
+    "flash_crowd_recovery"
+  ],
+  "held_out_stress_excluded_from_training": true,
+  "hyperparameters": {
+    "learning_rate": 0.0001,
+    "n_steps": 1024,
+    "batch_size": 128,
+    "n_epochs": 10,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.1,
+    "ent_coef": 0.001,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "log_std_init": 0.0,
+    "net_arch": {
+      "pi": [
+        256,
+        256,
+        128
+      ],
+      "vf": [
+        256,
+        256,
+        128
+      ]
+    }
+  }
+}

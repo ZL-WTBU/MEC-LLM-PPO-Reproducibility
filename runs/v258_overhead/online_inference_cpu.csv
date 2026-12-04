@@ -1,0 +1,13 @@
+﻿seed,component,scope,calls,mean_ms,median_ms,p95_ms,min_ms,max_ms
+42,student_encoder_99d_to_13d,encoder_only,500,0.279839,0.2444,0.603765,0.1422,0.7583
+42,raw_ppo_policy_99d,policy_only,500,0.437626,0.3655,0.88895,0.2115,1.1351
+42,llm_ppo_policy_112d,policy_only,500,0.33242,0.27805,0.583725,0.2114,0.9628
+42,llm_ppo_student_plus_policy,end_to_end_from_99d,500,0.728439,0.6791,1.02027,0.4106,4.43
+42,sac_policy_99d,policy_only,500,0.457214,0.40875,1.015335,0.2422,2.1716
+42,learned_encoder_ppo_99d,policy_with_trainable_features,500,0.469632,0.4359,0.751375,0.2563,1.4252
+43,student_encoder_99d_to_13d,encoder_only,500,0.253771,0.2536,0.315665,0.1434,0.5283
+43,raw_ppo_policy_99d,policy_only,500,0.326994,0.28415,0.408845,0.2165,2.2784
+43,llm_ppo_policy_112d,policy_only,500,0.332637,0.34465,0.432445,0.2081,0.897
+43,llm_ppo_student_plus_policy,end_to_end_from_99d,500,0.776144,0.65385,1.654395,0.3981,2.9947
+43,sac_policy_99d,policy_only,500,0.472984,0.4588,0.725455,0.2414,1.8455
+43,learned_encoder_ppo_99d,policy_with_trainable_features,500,0.467342,0.42325,1.05346,0.254,6.4171

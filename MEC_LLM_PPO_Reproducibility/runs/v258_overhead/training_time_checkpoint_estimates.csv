@@ -1,0 +1,11 @@
+﻿method,seed,first_checkpoint_exists,final_model_exists,timesteps_recorded,checkpoint_mtime_duration_s,checkpoint_mtime_duration_min,status
+LLM-PPO,42,True,True,512000,1339.127,22.319,"mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+LLM-PPO,43,True,True,512000,1348.922,22.482,"mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+Raw-PPO,42,True,True,512000,1279.634,21.327,"mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+Raw-PPO,43,True,True,512000,1428.887,23.815,"mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+Rule-PPO,42,True,True,512000,1167.91,19.465,"mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+Rule-PPO,43,True,True,512000,1178.525,19.642,"mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+LearnedEncoder-PPO,42,True,True,512000,1240.196,20.67,"mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+LearnedEncoder-PPO,43,True,True,512000,1226.698,20.445,"mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+SAC,42,True,True,512000,10544.271,175.738,"mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+SAC,43,True,True,512000,10236.689,170.611,"mtime estimate, includes evaluations/checkpoints, not directly instrumented"

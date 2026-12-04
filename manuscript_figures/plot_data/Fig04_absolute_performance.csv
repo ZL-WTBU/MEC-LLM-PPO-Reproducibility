@@ -1,0 +1,61 @@
+method,scenario,metric,n,mean,training_seed_sd,ci95_low,ci95_high,unit_of_n
+LLM-PPO,compute_inference_surge,completion_rate,5,0.2300930622,0.0178794407,0.2078931651,0.2522929594,training run
+LLM-PPO,compute_inference_surge,mean_completed_delay_s,5,16.4966777958,0.4037844145,15.9953213703,16.9980342214,training run
+LLM-PPO,compute_inference_surge,mean_queue_gcycles_per_user,5,101.4072633220,4.2378023225,96.1454222301,106.6691044138,training run
+LLM-PPO,compute_inference_surge,mean_energy_joules_per_user_slot,5,0.0184137208,0.0026006102,0.0151846892,0.0216427524,training run
+LLM-PPO,rush_double_peak,completion_rate,5,0.3685435137,0.0201846518,0.3434813654,0.3936056620,training run
+LLM-PPO,rush_double_peak,mean_completed_delay_s,5,15.6538405931,0.2750451919,15.3123324286,15.9953487577,training run
+LLM-PPO,rush_double_peak,mean_queue_gcycles_per_user,5,55.0432610246,1.5958606777,53.0617704661,57.0247515831,training run
+LLM-PPO,rush_double_peak,mean_energy_joules_per_user_slot,5,0.0170969263,0.0012463638,0.0155493864,0.0186444662,training run
+LLM-PPO,flash_crowd_recovery,completion_rate,5,0.5124369577,0.0236092842,0.4831226356,0.5417512797,training run
+LLM-PPO,flash_crowd_recovery,mean_completed_delay_s,5,14.5167941212,0.1759101521,14.2983763668,14.7352118757,training run
+LLM-PPO,flash_crowd_recovery,mean_queue_gcycles_per_user,5,35.0579628881,1.3808652006,33.3434201364,36.7725056398,training run
+LLM-PPO,flash_crowd_recovery,mean_energy_joules_per_user_slot,5,0.0159980447,0.0012913172,0.0143946886,0.0176014008,training run
+Raw-PPO,compute_inference_surge,completion_rate,5,0.2189243039,0.0117663752,0.2043146567,0.2335339510,training run
+Raw-PPO,compute_inference_surge,mean_completed_delay_s,5,16.8921690221,0.4665207892,16.3129163643,17.4714216800,training run
+Raw-PPO,compute_inference_surge,mean_queue_gcycles_per_user,5,104.8351461886,3.1745492283,100.8934867373,108.7768056400,training run
+Raw-PPO,compute_inference_surge,mean_energy_joules_per_user_slot,5,0.0260968452,0.0158954656,0.0063603385,0.0458333519,training run
+Raw-PPO,rush_double_peak,completion_rate,5,0.3571710962,0.0151685247,0.3383371912,0.3760050013,training run
+Raw-PPO,rush_double_peak,mean_completed_delay_s,5,15.7301912141,0.5444745246,15.0541477818,16.4062346463,training run
+Raw-PPO,rush_double_peak,mean_queue_gcycles_per_user,5,56.8193094358,1.6257612073,54.8006930694,58.8379258022,training run
+Raw-PPO,rush_double_peak,mean_energy_joules_per_user_slot,5,0.0198682669,0.0067499921,0.0114871809,0.0282493530,training run
+Raw-PPO,flash_crowd_recovery,completion_rate,5,0.4977219634,0.0191733562,0.4739154840,0.5215284428,training run
+Raw-PPO,flash_crowd_recovery,mean_completed_delay_s,5,14.5486144404,0.4317767130,14.0125015503,15.0847273305,training run
+Raw-PPO,flash_crowd_recovery,mean_queue_gcycles_per_user,5,36.4110919711,1.3027935773,34.7934863687,38.0286975736,training run
+Raw-PPO,flash_crowd_recovery,mean_energy_joules_per_user_slot,5,0.0173519058,0.0045053391,0.0117578793,0.0229459323,training run
+SAC,compute_inference_surge,completion_rate,2,0.2672564851,0.0052149648,0.2204019033,0.3141110670,training run
+SAC,compute_inference_surge,mean_completed_delay_s,2,15.7073458907,0.2135585396,13.7885992540,17.6260925274,training run
+SAC,compute_inference_surge,mean_queue_gcycles_per_user,2,91.3685193371,0.9658415226,82.6907807829,100.0462578912,training run
+SAC,compute_inference_surge,mean_energy_joules_per_user_slot,2,0.0353868244,0.0078453417,-0.0351007483,0.1058743971,training run
+SAC,rush_double_peak,completion_rate,2,0.3833632222,0.0054711971,0.3342064846,0.4325199597,training run
+SAC,rush_double_peak,mean_completed_delay_s,2,15.7600393024,0.0368961043,15.4285410808,16.0915375241,training run
+SAC,rush_double_peak,mean_queue_gcycles_per_user,2,50.8610340925,0.1258555306,49.7302674354,51.9918007496,training run
+SAC,rush_double_peak,mean_energy_joules_per_user_slot,2,0.0244641598,0.0021854765,0.0048284401,0.0440998795,training run
+SAC,flash_crowd_recovery,completion_rate,2,0.5080062246,0.0019945252,0.4900861336,0.5259263156,training run
+SAC,flash_crowd_recovery,mean_completed_delay_s,2,15.3490918070,0.0083893564,15.2737164588,15.4244671553,training run
+SAC,flash_crowd_recovery,mean_queue_gcycles_per_user,2,31.8584553908,0.4632285580,27.6965134748,36.0203973068,training run
+SAC,flash_crowd_recovery,mean_energy_joules_per_user_slot,2,0.0226523699,0.0010670108,0.0130656617,0.0322390782,training run
+Backlog-proportional,compute_inference_surge,completion_rate,5,0.3404648141,,,,evaluation episode
+Backlog-proportional,compute_inference_surge,mean_completed_delay_s,5,13.8279928310,,,,evaluation episode
+Backlog-proportional,compute_inference_surge,mean_energy_joules_per_user_slot,5,0.0275114665,,,,evaluation episode
+Backlog-proportional,compute_inference_surge,mean_queue_gcycles_per_user,5,79.3601643483,,,,evaluation episode
+Backlog-proportional,flash_crowd_recovery,completion_rate,5,0.3823603573,,,,evaluation episode
+Backlog-proportional,flash_crowd_recovery,mean_completed_delay_s,5,12.2075858378,,,,evaluation episode
+Backlog-proportional,flash_crowd_recovery,mean_energy_joules_per_user_slot,5,0.0208793836,,,,evaluation episode
+Backlog-proportional,flash_crowd_recovery,mean_queue_gcycles_per_user,5,30.4292064838,,,,evaluation episode
+Backlog-proportional,rush_double_peak,completion_rate,5,0.2886116690,,,,evaluation episode
+Backlog-proportional,rush_double_peak,mean_completed_delay_s,5,13.5737367414,,,,evaluation episode
+Backlog-proportional,rush_double_peak,mean_energy_joules_per_user_slot,5,0.0228597015,,,,evaluation episode
+Backlog-proportional,rush_double_peak,mean_queue_gcycles_per_user,5,47.9836272312,,,,evaluation episode
+Full offloading,compute_inference_surge,completion_rate,5,0.2501879319,,,,evaluation episode
+Full offloading,compute_inference_surge,mean_completed_delay_s,5,15.9696584738,,,,evaluation episode
+Full offloading,compute_inference_surge,mean_energy_joules_per_user_slot,5,0.0156968714,,,,evaluation episode
+Full offloading,compute_inference_surge,mean_queue_gcycles_per_user,5,99.0657510689,,,,evaluation episode
+Full offloading,flash_crowd_recovery,completion_rate,5,0.2375988436,,,,evaluation episode
+Full offloading,flash_crowd_recovery,mean_completed_delay_s,5,17.1312795297,,,,evaluation episode
+Full offloading,flash_crowd_recovery,mean_energy_joules_per_user_slot,5,0.0120456247,,,,evaluation episode
+Full offloading,flash_crowd_recovery,mean_queue_gcycles_per_user,5,48.7085104183,,,,evaluation episode
+Full offloading,rush_double_peak,completion_rate,5,0.1788039629,,,,evaluation episode
+Full offloading,rush_double_peak,mean_completed_delay_s,5,18.1661573029,,,,evaluation episode
+Full offloading,rush_double_peak,mean_energy_joules_per_user_slot,5,0.0122278026,,,,evaluation episode
+Full offloading,rush_double_peak,mean_queue_gcycles_per_user,5,69.2242877612,,,,evaluation episode

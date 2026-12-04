@@ -1,0 +1,106 @@
+{
+  "method": "File modification time difference: final model minus checkpoint_0.zip",
+  "limitation": "File timestamps may change when copied; training had periodic evaluation; not an instrumented training-only stopwatch.",
+  "rows": [
+    {
+      "method": "LLM-PPO",
+      "seed": 42,
+      "first_checkpoint_exists": true,
+      "final_model_exists": true,
+      "timesteps_recorded": 512000,
+      "checkpoint_mtime_duration_s": 1339.127,
+      "checkpoint_mtime_duration_min": 22.319,
+      "status": "mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+    },
+    {
+      "method": "LLM-PPO",
+      "seed": 43,
+      "first_checkpoint_exists": true,
+      "final_model_exists": true,
+      "timesteps_recorded": 512000,
+      "checkpoint_mtime_duration_s": 1348.922,
+      "checkpoint_mtime_duration_min": 22.482,
+      "status": "mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+    },
+    {
+      "method": "Raw-PPO",
+      "seed": 42,
+      "first_checkpoint_exists": true,
+      "final_model_exists": true,
+      "timesteps_recorded": 512000,
+      "checkpoint_mtime_duration_s": 1279.634,
+      "checkpoint_mtime_duration_min": 21.327,
+      "status": "mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+    },
+    {
+      "method": "Raw-PPO",
+      "seed": 43,
+      "first_checkpoint_exists": true,
+      "final_model_exists": true,
+      "timesteps_recorded": 512000,
+      "checkpoint_mtime_duration_s": 1428.887,
+      "checkpoint_mtime_duration_min": 23.815,
+      "status": "mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+    },
+    {
+      "method": "Rule-PPO",
+      "seed": 42,
+      "first_checkpoint_exists": true,
+      "final_model_exists": true,
+      "timesteps_recorded": 512000,
+      "checkpoint_mtime_duration_s": 1167.91,
+      "checkpoint_mtime_duration_min": 19.465,
+      "status": "mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+    },
+    {
+      "method": "Rule-PPO",
+      "seed": 43,
+      "first_checkpoint_exists": true,
+      "final_model_exists": true,
+      "timesteps_recorded": 512000,
+      "checkpoint_mtime_duration_s": 1178.525,
+      "checkpoint_mtime_duration_min": 19.642,
+      "status": "mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+    },
+    {
+      "method": "LearnedEncoder-PPO",
+      "seed": 42,
+      "first_checkpoint_exists": true,
+      "final_model_exists": true,
+      "timesteps_recorded": 512000,
+      "checkpoint_mtime_duration_s": 1240.196,
+      "checkpoint_mtime_duration_min": 20.67,
+      "status": "mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+    },
+    {
+      "method": "LearnedEncoder-PPO",
+      "seed": 43,
+      "first_checkpoint_exists": true,
+      "final_model_exists": true,
+      "timesteps_recorded": 512000,
+      "checkpoint_mtime_duration_s": 1226.698,
+      "checkpoint_mtime_duration_min": 20.445,
+      "status": "mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+    },
+    {
+      "method": "SAC",
+      "seed": 42,
+      "first_checkpoint_exists": true,
+      "final_model_exists": true,
+      "timesteps_recorded": 512000,
+      "checkpoint_mtime_duration_s": 10544.271,
+      "checkpoint_mtime_duration_min": 175.738,
+      "status": "mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+    },
+    {
+      "method": "SAC",
+      "seed": 43,
+      "first_checkpoint_exists": true,
+      "final_model_exists": true,
+      "timesteps_recorded": 512000,
+      "checkpoint_mtime_duration_s": 10236.689,
+      "checkpoint_mtime_duration_min": 170.611,
+      "status": "mtime estimate, includes evaluations/checkpoints, not directly instrumented"
+    }
+  ]
+}

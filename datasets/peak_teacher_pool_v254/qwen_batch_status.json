@@ -1,0 +1,48 @@
+{
+  "total_labels": 1151,
+  "labels_per_split": {
+    "train": 960,
+    "validation": 191
+  },
+  "remaining_per_split": {
+    "test": 224,
+    "train": 0,
+    "validation": 1
+  },
+  "models": {
+    "qwen3.7-max": 460,
+    "qwen3.8-flash": 191,
+    "qwen3.8-max": 500
+  },
+  "labels_per_scene": {
+    "train": {
+      "flash_crowd_recovery": 160,
+      "reference": 160,
+      "rush_double_peak": 160,
+      "uplink_video_surge": 160,
+      "bottleneck_switch": 160,
+      "compute_inference_surge": 160
+    },
+    "validation": {
+      "bottleneck_switch": 32,
+      "compute_inference_surge": 31,
+      "flash_crowd_recovery": 32,
+      "reference": 32,
+      "rush_double_peak": 32,
+      "uplink_video_surge": 32
+    }
+  },
+  "usage_tokens": {
+    "prompt_tokens": 2406838,
+    "completion_tokens": 60642,
+    "total_tokens": 2467480
+  },
+  "api_latency_seconds_total": 1877.4881620001397,
+  "issues": [],
+  "ready_for_training": false,
+  "label_files": [
+    "datasets\\peak_teacher_pool_v254\\qwen_labels_qwen37max.jsonl",
+    "datasets\\peak_teacher_pool_v254\\qwen_labels_qwen38flash.jsonl",
+    "datasets\\peak_teacher_pool_v254\\qwen_labels_v254.jsonl"
+  ]
+}

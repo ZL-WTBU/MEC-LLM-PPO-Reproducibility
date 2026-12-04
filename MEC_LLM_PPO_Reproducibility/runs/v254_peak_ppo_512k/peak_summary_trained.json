@@ -1,0 +1,377 @@
+{
+  "group_means": {
+    "reference/student_v23": {
+      "total_reward": -3657.7085460449175,
+      "mean_queue_gcycles_per_user": 6.3962110532438246,
+      "mean_energy_joules_per_user_slot": 0.012527041535751604,
+      "completion_rate": 0.8036182494111465,
+      "completed_task_count": 883.5,
+      "mean_completed_delay_s": 5.401053326700266,
+      "p95_completed_delay_s": 16.794499999999992,
+      "peak_queue_gcycles_per_user": 15.019023909372672,
+      "mean_offload": 0.11236936190987357
+    },
+    "rush_double_peak/student_v23": {
+      "total_reward": -13006.278357434365,
+      "mean_queue_gcycles_per_user": 53.778205707274445,
+      "mean_energy_joules_per_user_slot": 0.01723265102797957,
+      "completion_rate": 0.38690167540332915,
+      "completed_task_count": 701.0,
+      "mean_completed_delay_s": 15.383676049887608,
+      "p95_completed_delay_s": 32.964000000000006,
+      "peak_queue_gcycles_per_user": 88.00670409172577,
+      "mean_offload": 0.11508701421510747
+    },
+    "uplink_video_surge/student_v23": {
+      "total_reward": -12545.291480246808,
+      "mean_queue_gcycles_per_user": 50.14878817187403,
+      "mean_energy_joules_per_user_slot": 0.016103627102970208,
+      "completion_rate": 0.35005176001657956,
+      "completed_task_count": 714.7,
+      "mean_completed_delay_s": 13.933955461437098,
+      "p95_completed_delay_s": 30.184000000000005,
+      "peak_queue_gcycles_per_user": 86.97998621691578,
+      "mean_offload": 0.11218796432418676
+    },
+    "compute_inference_surge/student_v23": {
+      "total_reward": -16379.688619053946,
+      "mean_queue_gcycles_per_user": 98.3569264494571,
+      "mean_energy_joules_per_user_slot": 0.019141240546300366,
+      "completion_rate": 0.24747965520503698,
+      "completed_task_count": 524.1,
+      "mean_completed_delay_s": 16.15817110948976,
+      "p95_completed_delay_s": 34.307,
+      "peak_queue_gcycles_per_user": 166.27364768030836,
+      "mean_offload": 0.11921254366856912
+    },
+    "bottleneck_switch/student_v23": {
+      "total_reward": -14039.242125040702,
+      "mean_queue_gcycles_per_user": 68.02587130635352,
+      "mean_energy_joules_per_user_slot": 0.01612092220192748,
+      "completion_rate": 0.3439473694745008,
+      "completed_task_count": 776.2,
+      "mean_completed_delay_s": 13.97799036350126,
+      "p95_completed_delay_s": 29.720999999999997,
+      "peak_queue_gcycles_per_user": 157.72835759494856,
+      "mean_offload": 0.11368329006034139
+    },
+    "flash_crowd_recovery/student_v23": {
+      "total_reward": -10591.884061441151,
+      "mean_queue_gcycles_per_user": 33.90890072549528,
+      "mean_energy_joules_per_user_slot": 0.01640291448449833,
+      "completion_rate": 0.5346865148118752,
+      "completed_task_count": 674.9,
+      "mean_completed_delay_s": 14.329458619165337,
+      "p95_completed_delay_s": 31.1,
+      "peak_queue_gcycles_per_user": 50.40761963354286,
+      "mean_offload": 0.1135813983799894
+    },
+    "reference/numeric99": {
+      "total_reward": -3751.18136981683,
+      "mean_queue_gcycles_per_user": 6.727158237452537,
+      "mean_energy_joules_per_user_slot": 0.012841192105716997,
+      "completion_rate": 0.7957081736931879,
+      "completed_task_count": 874.1,
+      "mean_completed_delay_s": 5.5087298751304346,
+      "p95_completed_delay_s": 16.8445,
+      "peak_queue_gcycles_per_user": 15.824974386260527,
+      "mean_offload": 0.05389633293801337
+    },
+    "rush_double_peak/numeric99": {
+      "total_reward": -13239.940399761685,
+      "mean_queue_gcycles_per_user": 55.977533995425844,
+      "mean_energy_joules_per_user_slot": 0.018746402069069867,
+      "completion_rate": 0.3589352400371915,
+      "completed_task_count": 650.2,
+      "mean_completed_delay_s": 15.897634810638607,
+      "p95_completed_delay_s": 33.51299999999999,
+      "peak_queue_gcycles_per_user": 90.84027473935943,
+      "mean_offload": 0.04849280276246951
+    },
+    "uplink_video_surge/numeric99": {
+      "total_reward": -12430.553100329107,
+      "mean_queue_gcycles_per_user": 50.3814203718143,
+      "mean_energy_joules_per_user_slot": 0.017151154404671895,
+      "completion_rate": 0.3683348038190476,
+      "completed_task_count": 751.9,
+      "mean_completed_delay_s": 13.904855254078063,
+      "p95_completed_delay_s": 29.772,
+      "peak_queue_gcycles_per_user": 87.51410206796639,
+      "mean_offload": 0.04550637667923467
+    },
+    "compute_inference_surge/numeric99": {
+      "total_reward": -16808.425887781734,
+      "mean_queue_gcycles_per_user": 103.51215357781082,
+      "mean_energy_joules_per_user_slot": 0.020321943723447,
+      "completion_rate": 0.2183729810221869,
+      "completed_task_count": 462.5,
+      "mean_completed_delay_s": 16.943167355754635,
+      "p95_completed_delay_s": 34.740500000000004,
+      "peak_queue_gcycles_per_user": 178.19228366253637,
+      "mean_offload": 0.05216498950625653
+    },
+    "bottleneck_switch/numeric99": {
+      "total_reward": -13924.793062866112,
+      "mean_queue_gcycles_per_user": 68.32683634985344,
+      "mean_energy_joules_per_user_slot": 0.019426421836271794,
+      "completion_rate": 0.35749103157668044,
+      "completed_task_count": 806.7,
+      "mean_completed_delay_s": 13.835921743199828,
+      "p95_completed_delay_s": 29.234499999999997,
+      "peak_queue_gcycles_per_user": 157.7322934791598,
+      "mean_offload": 0.04737999371780316
+    },
+    "flash_crowd_recovery/numeric99": {
+      "total_reward": -10880.853648959248,
+      "mean_queue_gcycles_per_user": 35.70041069847456,
+      "mean_energy_joules_per_user_slot": 0.016501537957311123,
+      "completion_rate": 0.5005405414173646,
+      "completed_task_count": 631.6,
+      "mean_completed_delay_s": 14.669375251072191,
+      "p95_completed_delay_s": 31.686500000000002,
+      "peak_queue_gcycles_per_user": 51.48501061630342,
+      "mean_offload": 0.04959499174982309
+    },
+    "reference/rule112": {
+      "total_reward": -3935.3556220426667,
+      "mean_queue_gcycles_per_user": 7.203418382464674,
+      "mean_energy_joules_per_user_slot": 0.011522798235254334,
+      "completion_rate": 0.7769153021362744,
+      "completed_task_count": 853.5,
+      "mean_completed_delay_s": 5.831148126785811,
+      "p95_completed_delay_s": 17.758999999999993,
+      "peak_queue_gcycles_per_user": 16.45174539297431,
+      "mean_offload": 0.029140711632983873
+    },
+    "rush_double_peak/rule112": {
+      "total_reward": -13300.90856037138,
+      "mean_queue_gcycles_per_user": 57.17132941737087,
+      "mean_energy_joules_per_user_slot": 0.01591238086744119,
+      "completion_rate": 0.3529146818908258,
+      "completed_task_count": 639.3,
+      "mean_completed_delay_s": 15.889418533205898,
+      "p95_completed_delay_s": 33.6425,
+      "peak_queue_gcycles_per_user": 92.55466737962986,
+      "mean_offload": 0.030484764446622577
+    },
+    "uplink_video_surge/rule112": {
+      "total_reward": -12431.283398499178,
+      "mean_queue_gcycles_per_user": 51.05928657613179,
+      "mean_energy_joules_per_user_slot": 0.015330595338320643,
+      "completion_rate": 0.36597474668173435,
+      "completed_task_count": 747.1,
+      "mean_completed_delay_s": 13.851778352691113,
+      "p95_completed_delay_s": 29.707,
+      "peak_queue_gcycles_per_user": 88.57655183724378,
+      "mean_offload": 0.029716336133433507
+    },
+    "compute_inference_surge/rule112": {
+      "total_reward": -16944.729949863624,
+      "mean_queue_gcycles_per_user": 105.6192515920466,
+      "mean_energy_joules_per_user_slot": 0.01689975894062879,
+      "completion_rate": 0.21473135923654194,
+      "completed_task_count": 454.8,
+      "mean_completed_delay_s": 17.02950957538748,
+      "p95_completed_delay_s": 34.945499999999996,
+      "peak_queue_gcycles_per_user": 182.88482145858987,
+      "mean_offload": 0.031262150577143474
+    },
+    "bottleneck_switch/rule112": {
+      "total_reward": -13985.836576173591,
+      "mean_queue_gcycles_per_user": 69.03220898178861,
+      "mean_energy_joules_per_user_slot": 0.01607208873404572,
+      "completion_rate": 0.35046480058137425,
+      "completed_task_count": 790.9,
+      "mean_completed_delay_s": 13.974148634757341,
+      "p95_completed_delay_s": 29.3795,
+      "peak_queue_gcycles_per_user": 158.8546676639341,
+      "mean_offload": 0.030470027038397962
+    },
+    "flash_crowd_recovery/rule112": {
+      "total_reward": -10892.716200293351,
+      "mean_queue_gcycles_per_user": 36.75593249508746,
+      "mean_energy_joules_per_user_slot": 0.014704858395668794,
+      "completion_rate": 0.49316314714021947,
+      "completed_task_count": 622.3,
+      "mean_completed_delay_s": 14.703575448250422,
+      "p95_completed_delay_s": 31.7455,
+      "peak_queue_gcycles_per_user": 52.43149534479704,
+      "mean_offload": 0.030041586546792093
+    }
+  },
+  "paired_student_contrasts": [
+    {
+      "scenario": "bottleneck_switch",
+      "student_minus": "numeric99",
+      "paired_n": 10,
+      "per_training_seed_reward_gain": {
+        "42": -164.11321895166583,
+        "43": -64.78490539751765
+      },
+      "mean_reward_gain": -114.44906217459175,
+      "reward_win_fraction": 0.5,
+      "mean_completion_gain": -0.013543662102179688,
+      "mean_backlog_reduction": 0.3009650434999173,
+      "mean_delay_reduction": -0.14206862030143447
+    },
+    {
+      "scenario": "bottleneck_switch",
+      "student_minus": "rule112",
+      "paired_n": 10,
+      "per_training_seed_reward_gain": {
+        "42": 14.836098048738858,
+        "43": -121.64719578296535
+      },
+      "mean_reward_gain": -53.40554886711325,
+      "reward_win_fraction": 0.4,
+      "mean_completion_gain": -0.0065174311068734395,
+      "mean_backlog_reduction": 1.0063376754350812,
+      "mean_delay_reduction": -0.003841728743918793
+    },
+    {
+      "scenario": "compute_inference_surge",
+      "student_minus": "numeric99",
+      "paired_n": 10,
+      "per_training_seed_reward_gain": {
+        "42": 280.5684810221443,
+        "43": 576.9060564334297
+      },
+      "mean_reward_gain": 428.73726872778695,
+      "reward_win_fraction": 1.0,
+      "mean_completion_gain": 0.029106674182850047,
+      "mean_backlog_reduction": 5.155227128353738,
+      "mean_delay_reduction": 0.7849962462648812
+    },
+    {
+      "scenario": "compute_inference_surge",
+      "student_minus": "rule112",
+      "paired_n": 10,
+      "per_training_seed_reward_gain": {
+        "42": 380.335783832812,
+        "43": 749.746877786543
+      },
+      "mean_reward_gain": 565.0413308096774,
+      "reward_win_fraction": 1.0,
+      "mean_completion_gain": 0.032748295968495,
+      "mean_backlog_reduction": 7.262325142589506,
+      "mean_delay_reduction": 0.871338465897723
+    },
+    {
+      "scenario": "flash_crowd_recovery",
+      "student_minus": "numeric99",
+      "paired_n": 10,
+      "per_training_seed_reward_gain": {
+        "42": 261.52069691254985,
+        "43": 316.4184781236436
+      },
+      "mean_reward_gain": 288.9695875180967,
+      "reward_win_fraction": 1.0,
+      "mean_completion_gain": 0.03414597339451057,
+      "mean_backlog_reduction": 1.7915099729792803,
+      "mean_delay_reduction": 0.3399166319068557
+    },
+    {
+      "scenario": "flash_crowd_recovery",
+      "student_minus": "rule112",
+      "paired_n": 10,
+      "per_training_seed_reward_gain": {
+        "42": 286.22796852411557,
+        "43": 315.43630918028646
+      },
+      "mean_reward_gain": 300.832138852201,
+      "reward_win_fraction": 0.9,
+      "mean_completion_gain": 0.0415233676716558,
+      "mean_backlog_reduction": 2.8470317695921725,
+      "mean_delay_reduction": 0.37411682908508703
+    },
+    {
+      "scenario": "reference",
+      "student_minus": "numeric99",
+      "paired_n": 10,
+      "per_training_seed_reward_gain": {
+        "42": 151.07719147895287,
+        "43": 35.86845606487132
+      },
+      "mean_reward_gain": 93.47282377191209,
+      "reward_win_fraction": 0.5,
+      "mean_completion_gain": 0.007910075717958542,
+      "mean_backlog_reduction": 0.33094718420871344,
+      "mean_delay_reduction": 0.1076765484301685
+    },
+    {
+      "scenario": "reference",
+      "student_minus": "rule112",
+      "paired_n": 10,
+      "per_training_seed_reward_gain": {
+        "42": 317.86470111626613,
+        "43": 237.42945087923255
+      },
+      "mean_reward_gain": 277.6470759977493,
+      "reward_win_fraction": 0.8,
+      "mean_completion_gain": 0.026702947274872157,
+      "mean_backlog_reduction": 0.80720732922085,
+      "mean_delay_reduction": 0.4300948000855452
+    },
+    {
+      "scenario": "rush_double_peak",
+      "student_minus": "numeric99",
+      "paired_n": 10,
+      "per_training_seed_reward_gain": {
+        "42": 152.5516761522311,
+        "43": 314.7724085024107
+      },
+      "mean_reward_gain": 233.66204232732088,
+      "reward_win_fraction": 1.0,
+      "mean_completion_gain": 0.027966435366137687,
+      "mean_backlog_reduction": 2.1993282881513947,
+      "mean_delay_reduction": 0.513958760750995
+    },
+    {
+      "scenario": "rush_double_peak",
+      "student_minus": "rule112",
+      "paired_n": 10,
+      "per_training_seed_reward_gain": {
+        "42": 194.54835299378428,
+        "43": 394.71205288024356
+      },
+      "mean_reward_gain": 294.6302029370139,
+      "reward_win_fraction": 1.0,
+      "mean_completion_gain": 0.03398699351250336,
+      "mean_backlog_reduction": 3.3931237100964267,
+      "mean_delay_reduction": 0.5057424833182889
+    },
+    {
+      "scenario": "uplink_video_surge",
+      "student_minus": "numeric99",
+      "paired_n": 10,
+      "per_training_seed_reward_gain": {
+        "42": -133.1670140166807,
+        "43": -96.30974581872142
+      },
+      "mean_reward_gain": -114.73837991770105,
+      "reward_win_fraction": 0.5,
+      "mean_completion_gain": -0.018283043802468035,
+      "mean_backlog_reduction": 0.23263219994027154,
+      "mean_delay_reduction": -0.029100207359036467
+    },
+    {
+      "scenario": "uplink_video_surge",
+      "student_minus": "rule112",
+      "paired_n": 10,
+      "per_training_seed_reward_gain": {
+        "42": -30.269106567673226,
+        "43": -197.74705692758434
+      },
+      "mean_reward_gain": -114.00808174762878,
+      "reward_win_fraction": 0.3,
+      "mean_completion_gain": -0.015922986665154813,
+      "mean_backlog_reduction": 0.9104984042577655,
+      "mean_delay_reduction": -0.08217710874598386
+    }
+  ],
+  "warning": [
+    "Use distinct training seeds as statistical clusters",
+    "Do not choose reported scenarios from test performance",
+    "Keep steady and unseen scenarios; no LLM superiority implied if negative"
+  ]
+}

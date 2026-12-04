@@ -1,0 +1,67 @@
+{
+  "conditions": [
+    "reference_control",
+    "unseen_joint_stress",
+    "channel_noise_x4",
+    "high_mobility",
+    "active_users_8",
+    "active_users_6"
+  ],
+  "train_seeds": [
+    42,
+    43
+  ],
+  "eval_seeds": [
+    1601,
+    1602,
+    1603,
+    1604,
+    1605
+  ],
+  "methods": [
+    "student_v23",
+    "numeric99",
+    "rule112",
+    "learned112",
+    "sac_numeric99"
+  ],
+  "conditions_definition": {
+    "reference_control": {
+      "base_scene": "reference",
+      "description": "Unmodified 10-user reference; regression control",
+      "type": "in_distribution_control"
+    },
+    "unseen_joint_stress": {
+      "base_scene": "unseen_joint_stress",
+      "description": "Entirely held-out joint high uplink/compute workload and interference",
+      "type": "unseen_workload"
+    },
+    "channel_noise_x4": {
+      "base_scene": "reference",
+      "noise_multiplier": 4.0,
+      "description": "Reference workload with 4x baseline channel noise power density",
+      "type": "channel"
+    },
+    "high_mobility": {
+      "base_scene": "reference",
+      "min_speed": 8.0,
+      "max_speed": 15.0,
+      "description": "Reference workload with device speeds 8-15 m/s (base 1-5 m/s)",
+      "type": "mobility"
+    },
+    "active_users_8": {
+      "base_scene": "reference",
+      "active_users": 8,
+      "description": "8 users generating tasks within a fixed 10-device simulator",
+      "type": "active_user_count"
+    },
+    "active_users_6": {
+      "base_scene": "reference",
+      "active_users": 6,
+      "description": "6 users generating tasks within a fixed 10-device simulator",
+      "type": "active_user_count"
+    }
+  },
+  "project": "synthetic 10-device MEC, fixed 99D observation / 12D action",
+  "note": "Frozen pretrained policies; no new training"
+}

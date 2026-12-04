@@ -1,0 +1,47 @@
+{
+  "prompt_version": "mec-semantic-teacher-v2.2-2-physics",
+  "runs": [
+    {
+      "model": "qwen3.8-max",
+      "annotations": 500,
+      "earliest_utc": "2026-11-07T14:10:09.065393+00:00",
+      "latest_utc": "2026-11-07T14:49:07.605769+00:00",
+      "decoding": {
+        "temperature": null,
+        "max_output_tokens": 1024,
+        "max_tokens_field": "max_completion_tokens",
+        "json_mode": true,
+        "enable_thinking": false
+      },
+      "file": "datasets/peak_teacher_pool_v254/qwen_labels_v254.jsonl"
+    },
+    {
+      "model": "qwen3.7-max",
+      "annotations": 460,
+      "earliest_utc": "2026-11-07T15:00:52.685060+00:00",
+      "latest_utc": "2026-11-07T15:31:48.348310+00:00",
+      "decoding": {
+        "temperature": null,
+        "max_output_tokens": 1024,
+        "max_tokens_field": "max_completion_tokens",
+        "json_mode": true,
+        "enable_thinking": false
+      },
+      "file": "datasets/peak_teacher_pool_v254/qwen_labels_qwen37max.jsonl"
+    },
+    {
+      "model": "qwen3.8-flash",
+      "annotations": 191,
+      "earliest_utc": "2026-11-07T15:42:50.462698+00:00",
+      "latest_utc": "2026-11-07T16:08:21.188151+00:00",
+      "decoding": {
+        "temperature": null,
+        "max_output_tokens": 1024,
+        "max_tokens_field": "max_completion_tokens",
+        "json_mode": true,
+        "enable_thinking": false
+      },
+      "file": "datasets/peak_teacher_pool_v254/qwen_labels_qwen38flash.jsonl"
+    }
+  ]
+}

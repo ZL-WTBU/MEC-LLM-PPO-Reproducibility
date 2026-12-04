@@ -1,0 +1,2 @@
+# In addition to original V2.2 requirements.txt and installed PyTorch
+scikit-learn>=1.2

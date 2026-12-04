@@ -1,0 +1,4 @@
+condition,display_name,raw_pct,llm_pct,difference_pp,relative_change_pct,sd_of_per_train_relative_pct,training_runs
+unseen_joint_stress,Held-out joint stress,24.8327157646,24.8644925283,0.0317767637,0.1279633046,1.3046028762,2
+channel_noise_x4,4× channel noise,78.7855129270,76.4786368273,-2.3068760997,-2.9280460506,2.5629455631,2
+high_mobility,High mobility,79.3392086217,80.5306001235,1.1913915018,1.5016427848,0.2322766781,2

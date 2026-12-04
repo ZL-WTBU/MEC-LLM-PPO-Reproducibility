@@ -1,0 +1,111 @@
+{
+  "interpretation": "heuristic physical consistency screen; NOT ground truth, performance proof, or automatic label correction",
+  "states_path": "datasets/semantic_probe_states.jsonl",
+  "labels_path": "datasets/real_llm_labels_qwen_probe.jsonl",
+  "counts": {
+    "audited": 3,
+    "with_warnings": 2,
+    "warnings_by_code": {
+      "local_vs_uplink_contradiction": 1,
+      "trend_stable_with_large_pending_change": 1
+    }
+  },
+  "rows": [
+    {
+      "sample_id": "run42_step0250",
+      "label": {
+        "congestion_score": 0.85,
+        "communication_pressure": 0.82,
+        "computation_pressure": 0.88,
+        "load_trend": "increasing",
+        "bottleneck_type": "local_computation"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 1.688507,
+        "mean_uplink_pending_workload_Gcycles_per_user": 6.724732,
+        "mean_edge_queue_Gcycles_per_user": 0.179004,
+        "mean_total_pending_Gcycles_per_user": 8.592242,
+        "mean_uplink_queue_MB_per_user": 16.939949,
+        "mean_uplink_rate_MB_per_s_per_user": 1.115279,
+        "uplink_clearance_proxy_s_ratio_of_means": 15.188975,
+        "local_clearance_reference_range_s": [
+          1.125671,
+          3.377013
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.089502,
+        "recent_pending_workload_relative_change": 0.1046,
+        "recent_pending_workload_trend_10pct_reference": "increasing"
+      },
+      "warnings": [
+        {
+          "code": "local_vs_uplink_contradiction",
+          "severity": "high",
+          "message": "uplink clearance proxy >3x even the slowest local CPU reference; local-only bottleneck needs explanation"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "sample_id": "run42_step0150",
+      "label": {
+        "congestion_score": 0.65,
+        "communication_pressure": 0.7,
+        "computation_pressure": 0.55,
+        "load_trend": "increasing",
+        "bottleneck_type": "mixed"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 0.269325,
+        "mean_uplink_pending_workload_Gcycles_per_user": 1.321483,
+        "mean_edge_queue_Gcycles_per_user": 0.050801,
+        "mean_total_pending_Gcycles_per_user": 1.641609,
+        "mean_uplink_queue_MB_per_user": 3.231109,
+        "mean_uplink_rate_MB_per_s_per_user": 1.075848,
+        "uplink_clearance_proxy_s_ratio_of_means": 3.003313,
+        "local_clearance_reference_range_s": [
+          0.17955,
+          0.538649
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.025401,
+        "recent_pending_workload_relative_change": 0.17721,
+        "recent_pending_workload_trend_10pct_reference": "increasing"
+      },
+      "warnings": [],
+      "status": "no_automatic_warning"
+    },
+    {
+      "sample_id": "run42_step0050",
+      "label": {
+        "congestion_score": 0.45,
+        "communication_pressure": 0.6,
+        "computation_pressure": 0.35,
+        "load_trend": "stable",
+        "bottleneck_type": "communication"
+      },
+      "physical_evidence": {
+        "mean_local_queue_Gcycles_per_user": 0.121026,
+        "mean_uplink_pending_workload_Gcycles_per_user": 0.412879,
+        "mean_edge_queue_Gcycles_per_user": 0.025703,
+        "mean_total_pending_Gcycles_per_user": 0.559608,
+        "mean_uplink_queue_MB_per_user": 0.998682,
+        "mean_uplink_rate_MB_per_s_per_user": 0.931834,
+        "uplink_clearance_proxy_s_ratio_of_means": 1.071739,
+        "local_clearance_reference_range_s": [
+          0.080684,
+          0.242053
+        ],
+        "edge_clearance_proxy_s_equal_cpu_share": 0.012851,
+        "recent_pending_workload_relative_change": 0.244693,
+        "recent_pending_workload_trend_10pct_reference": "increasing"
+      },
+      "warnings": [
+        {
+          "code": "trend_stable_with_large_pending_change",
+          "severity": "review",
+          "message": "current pending workload changed >=15% from oldest of at least 3 past states"
+        }
+      ],
+      "status": "review_required"
+    }
+  ]
+}

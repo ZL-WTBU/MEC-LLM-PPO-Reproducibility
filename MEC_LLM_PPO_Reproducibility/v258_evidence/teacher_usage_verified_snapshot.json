@@ -1,0 +1,48 @@
+{
+  "source_type": "archived_original_api_response_jsonl_audited_2026-11-08",
+  "local_jsonl_reaudited": false,
+  "per_model": [
+    {
+      "model": "qwen3.8-max",
+      "valid_calls": 500,
+      "input_tokens": 1039717,
+      "output_tokens": 20034,
+      "total_tokens": 1059751,
+      "latency_total_s": 798.346941,
+      "latency_mean_s": 1.596694,
+      "latency_median_s": 1.556314,
+      "latency_p95_s": 1.872908
+    },
+    {
+      "model": "qwen3.7-max",
+      "valid_calls": 460,
+      "input_tokens": 972888,
+      "output_tokens": 28801,
+      "total_tokens": 1001689,
+      "latency_total_s": 831.536143,
+      "latency_mean_s": 1.807687,
+      "latency_median_s": 1.783555,
+      "latency_p95_s": 2.075485
+    },
+    {
+      "model": "qwen3.8-flash",
+      "valid_calls": 191,
+      "input_tokens": 394233,
+      "output_tokens": 11807,
+      "total_tokens": 406040,
+      "latency_total_s": 247.605078,
+      "latency_mean_s": 1.296362,
+      "latency_median_s": 1.273123,
+      "latency_p95_s": 1.714255
+    }
+  ],
+  "overall": {
+    "valid_calls": 1151,
+    "input_tokens": 2406838,
+    "output_tokens": 60642,
+    "total_tokens": 2467480,
+    "latency_total_s": 1877.488162,
+    "latency_weighted_mean_s": 1.63118
+  },
+  "scope": "Valid API responses only; no claims about billed attempts or actual currency pricing."
+}

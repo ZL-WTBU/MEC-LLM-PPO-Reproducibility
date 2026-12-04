@@ -1,0 +1,31 @@
+{
+  "algorithm": "SAC",
+  "mode": "numeric99",
+  "seed": 42,
+  "timesteps": 512000,
+  "training_scenarios": [
+    "reference",
+    "rush_double_peak",
+    "uplink_video_surge",
+    "compute_inference_surge",
+    "bottleneck_switch",
+    "flash_crowd_recovery"
+  ],
+  "holdout_scenario_is_excluded": true,
+  "hyperparameters": {
+    "learning_rate": 0.0003,
+    "buffer_size": 100000,
+    "learning_starts": 1000,
+    "batch_size": 256,
+    "train_freq": 1,
+    "gradient_steps": 1,
+    "gamma": 0.99,
+    "tau": 0.005,
+    "ent_coef": "auto",
+    "net_arch": [
+      256,
+      256
+    ]
+  },
+  "comparison_scope": "SAC uses 99D physical state, same environment, same interaction budget"
+}

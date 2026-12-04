@@ -1,0 +1,156 @@
+{
+  "hardware": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "logical_cpus": 8,
+    "python": "3.14.6",
+    "torch": "2.15.0+cpu",
+    "sb3": "2.9.2",
+    "torch_threads": 1
+  },
+  "configuration": {
+    "device": "cpu",
+    "eval_seed": 1601,
+    "sampled_states": 64,
+    "warmup_calls_per_component": 100,
+    "timed_calls_per_component": 500,
+    "deterministic_action": true,
+    "measurement_boundary": "Normalized 99D physical feature row -> student encoder (13D) -> PPO action; excludes raw state sampling, simulation, remote API and task service time.",
+    "note": "Five policies loaded from original trained weights, no train()/learn() calls, no cloud LLM calls."
+  },
+  "records": [
+    {
+      "seed": 42,
+      "component": "student_encoder_99d_to_13d",
+      "scope": "encoder_only",
+      "calls": 500,
+      "mean_ms": 0.279839,
+      "median_ms": 0.2444,
+      "p95_ms": 0.603765,
+      "min_ms": 0.1422,
+      "max_ms": 0.7583
+    },
+    {
+      "seed": 42,
+      "component": "raw_ppo_policy_99d",
+      "scope": "policy_only",
+      "calls": 500,
+      "mean_ms": 0.437626,
+      "median_ms": 0.3655,
+      "p95_ms": 0.88895,
+      "min_ms": 0.2115,
+      "max_ms": 1.1351
+    },
+    {
+      "seed": 42,
+      "component": "llm_ppo_policy_112d",
+      "scope": "policy_only",
+      "calls": 500,
+      "mean_ms": 0.33242,
+      "median_ms": 0.27805,
+      "p95_ms": 0.583725,
+      "min_ms": 0.2114,
+      "max_ms": 0.9628
+    },
+    {
+      "seed": 42,
+      "component": "llm_ppo_student_plus_policy",
+      "scope": "end_to_end_from_99d",
+      "calls": 500,
+      "mean_ms": 0.728439,
+      "median_ms": 0.6791,
+      "p95_ms": 1.02027,
+      "min_ms": 0.4106,
+      "max_ms": 4.43
+    },
+    {
+      "seed": 42,
+      "component": "sac_policy_99d",
+      "scope": "policy_only",
+      "calls": 500,
+      "mean_ms": 0.457214,
+      "median_ms": 0.40875,
+      "p95_ms": 1.015335,
+      "min_ms": 0.2422,
+      "max_ms": 2.1716
+    },
+    {
+      "seed": 42,
+      "component": "learned_encoder_ppo_99d",
+      "scope": "policy_with_trainable_features",
+      "calls": 500,
+      "mean_ms": 0.469632,
+      "median_ms": 0.4359,
+      "p95_ms": 0.751375,
+      "min_ms": 0.2563,
+      "max_ms": 1.4252
+    },
+    {
+      "seed": 43,
+      "component": "student_encoder_99d_to_13d",
+      "scope": "encoder_only",
+      "calls": 500,
+      "mean_ms": 0.253771,
+      "median_ms": 0.2536,
+      "p95_ms": 0.315665,
+      "min_ms": 0.1434,
+      "max_ms": 0.5283
+    },
+    {
+      "seed": 43,
+      "component": "raw_ppo_policy_99d",
+      "scope": "policy_only",
+      "calls": 500,
+      "mean_ms": 0.326994,
+      "median_ms": 0.28415,
+      "p95_ms": 0.408845,
+      "min_ms": 0.2165,
+      "max_ms": 2.2784
+    },
+    {
+      "seed": 43,
+      "component": "llm_ppo_policy_112d",
+      "scope": "policy_only",
+      "calls": 500,
+      "mean_ms": 0.332637,
+      "median_ms": 0.34465,
+      "p95_ms": 0.432445,
+      "min_ms": 0.2081,
+      "max_ms": 0.897
+    },
+    {
+      "seed": 43,
+      "component": "llm_ppo_student_plus_policy",
+      "scope": "end_to_end_from_99d",
+      "calls": 500,
+      "mean_ms": 0.776144,
+      "median_ms": 0.65385,
+      "p95_ms": 1.654395,
+      "min_ms": 0.3981,
+      "max_ms": 2.9947
+    },
+    {
+      "seed": 43,
+      "component": "sac_policy_99d",
+      "scope": "policy_only",
+      "calls": 500,
+      "mean_ms": 0.472984,
+      "median_ms": 0.4588,
+      "p95_ms": 0.725455,
+      "min_ms": 0.2414,
+      "max_ms": 1.8455
+    },
+    {
+      "seed": 43,
+      "component": "learned_encoder_ppo_99d",
+      "scope": "policy_with_trainable_features",
+      "calls": 500,
+      "mean_ms": 0.467342,
+      "median_ms": 0.42325,
+      "p95_ms": 1.05346,
+      "min_ms": 0.254,
+      "max_ms": 6.4171
+    }
+  ]
+}

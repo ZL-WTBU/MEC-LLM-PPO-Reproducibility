@@ -1,0 +1,23 @@
+{
+  "mode": "rule112",
+  "seed": 44,
+  "timesteps": 512000,
+  "training_scenarios": [
+    "reference",
+    "rush_double_peak",
+    "uplink_video_surge",
+    "compute_inference_surge",
+    "bottleneck_switch",
+    "flash_crowd_recovery"
+  ],
+  "student_checkpoint": null,
+  "reference_scenario_is_in_training": true,
+  "unseen_joint_stress_entirely_excluded_from_training": true,
+  "PPO": {
+    "n_steps": 1024,
+    "n_epochs": 10,
+    "log_std_init": 0.0,
+    "reward_normalized": false
+  },
+  "data": "Synthetic nonstationary 10-user MEC environment; no real trace claim"
+}

@@ -1,0 +1,52 @@
+{
+  "seed": 42,
+  "best_epoch": 29,
+  "epochs_run": 74,
+  "best_validation_loss": 0.40545234084129333,
+  "validation_teacher_imitation": {
+    "score_mae_by_name": {
+      "congestion_score": 0.08937248587608337,
+      "communication_pressure": 0.09244588017463684,
+      "computation_pressure": 0.11246137320995331
+    },
+    "score_mse": 0.015923773869872093,
+    "trend": {
+      "accuracy": 0.8795811518324608,
+      "macro_f1": 0.8464539007092198,
+      "recall_by_class": {
+        "decreasing": 0.6,
+        "stable": 0.864,
+        "increasing": 0.9545454545454546,
+        "unknown": 1.0
+      },
+      "class_support": {
+        "decreasing": 10,
+        "stable": 125,
+        "increasing": 44,
+        "unknown": 12
+      }
+    },
+    "bottleneck": {
+      "accuracy": 0.774869109947644,
+      "macro_f1": 0.4588962792383134,
+      "recall_by_class": {
+        "communication": 0.0967741935483871,
+        "local_computation": 0.9893617021276596,
+        "edge_computation": null,
+        "mixed": 0.7407407407407407,
+        "none": 1.0,
+        "unknown": null
+      },
+      "class_support": {
+        "communication": 31,
+        "local_computation": 94,
+        "edge_computation": 0,
+        "mixed": 54,
+        "none": 12,
+        "unknown": 0
+      }
+    }
+  },
+  "checkpoint": "/mnt/data/MEC_三教师正式学生训练结果/seed42/student_encoder_v23.pt",
+  "interpretation": "Validation measures imitation of Qwen3.8-Flash labels; PPO reward improvement must be tested separately."
+}

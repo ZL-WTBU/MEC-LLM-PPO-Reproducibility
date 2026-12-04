@@ -1,0 +1,4 @@
+﻿teacher_model,valid_responses,input_tokens,output_tokens,total_tokens
+qwen3.8-max,500,1039717,20034,1059751
+qwen3.7-max,460,972888,28801,1001689
+qwen3.8-flash,191,394233,11807,406040

@@ -1,0 +1,48 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "congestion_score",
+    "communication_pressure",
+    "computation_pressure",
+    "load_trend",
+    "bottleneck_type"
+  ],
+  "properties": {
+    "congestion_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "communication_pressure": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "computation_pressure": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "load_trend": {
+      "type": "string",
+      "enum": [
+        "decreasing",
+        "stable",
+        "increasing",
+        "unknown"
+      ]
+    },
+    "bottleneck_type": {
+      "type": "string",
+      "enum": [
+        "communication",
+        "local_computation",
+        "edge_computation",
+        "mixed",
+        "none",
+        "unknown"
+      ]
+    }
+  }
+}

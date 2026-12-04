@@ -1,0 +1,114 @@
+{
+  "variant": "trend_aux_class_balanced",
+  "seed": 42,
+  "epochs_run": 135,
+  "best_epoch": 90,
+  "best_validation_loss": 0.22331109642982483,
+  "validation_teacher_imitation": {
+    "scores_mae_by_name": {
+      "congestion_score": 0.0317290835082531,
+      "communication_pressure": 0.06172332540154457,
+      "computation_pressure": 0.0358133539557457
+    },
+    "score_mse": 0.0054246517829597,
+    "trend": {
+      "accuracy": 0.9581151832460733,
+      "macro_f1": 0.9223707664884135,
+      "per_class_recall": {
+        "decreasing": 0.6666666666666666,
+        "stable": 0.9615384615384616,
+        "increasing": 1.0,
+        "unknown": 1.0
+      },
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          125,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          40,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "bottleneck": {
+      "accuracy": 0.8586387434554974,
+      "macro_f1": 0.4414176245210728,
+      "per_class_recall": {
+        "communication": 0.0,
+        "local_computation": 0.9210526315789473,
+        "edge_computation": 0.0,
+        "mixed": 0.7966101694915254,
+        "none": 0.9230769230769231,
+        "unknown": 0.0
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          105,
+          0,
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          47,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "caution": "Only validation teacher imitation, not LLM unique value or PPO improvement."
+}

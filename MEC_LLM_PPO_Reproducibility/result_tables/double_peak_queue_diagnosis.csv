@@ -1,0 +1,5 @@
+﻿Policy,Local,Uplink,Edge,Total,Edge reserved (%),Edge used (%)
+Full offloading,0.00,69.04,0.19,69.22,100.00,27.98
+Backlog-proportional,2.36,45.47,0.15,47.98,100.00,26.34
+Raw-PPO,55.21,0.72,0.04,55.98,45.23,6.58
+LLM-PPO,49.94,3.70,0.13,53.78,34.43,12.44

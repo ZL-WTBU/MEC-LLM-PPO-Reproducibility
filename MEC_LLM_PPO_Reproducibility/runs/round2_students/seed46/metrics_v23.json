@@ -1,0 +1,52 @@
+{
+  "seed": 46,
+  "best_epoch": 35,
+  "epochs_run": 80,
+  "best_validation_loss": 0.3985401391983032,
+  "validation_teacher_imitation": {
+    "score_mae_by_name": {
+      "congestion_score": 0.07437478005886078,
+      "communication_pressure": 0.08053255826234818,
+      "computation_pressure": 0.10904804617166519
+    },
+    "score_mse": 0.01384906005114317,
+    "trend": {
+      "accuracy": 0.93717277486911,
+      "macro_f1": 0.929532881408758,
+      "recall_by_class": {
+        "decreasing": 0.8,
+        "stable": 0.952,
+        "increasing": 0.9090909090909091,
+        "unknown": 1.0
+      },
+      "class_support": {
+        "decreasing": 10,
+        "stable": 125,
+        "increasing": 44,
+        "unknown": 12
+      }
+    },
+    "bottleneck": {
+      "accuracy": 0.7643979057591623,
+      "macro_f1": 0.4544650435559527,
+      "recall_by_class": {
+        "communication": 0.0967741935483871,
+        "local_computation": 0.9787234042553191,
+        "edge_computation": null,
+        "mixed": 0.7222222222222222,
+        "none": 1.0,
+        "unknown": null
+      },
+      "class_support": {
+        "communication": 31,
+        "local_computation": 94,
+        "edge_computation": 0,
+        "mixed": 54,
+        "none": 12,
+        "unknown": 0
+      }
+    }
+  },
+  "checkpoint": "runs\\round2_students\\seed46\\student_encoder_v23.pt",
+  "interpretation": "Validation measures imitation of Qwen3.8-Flash labels; PPO reward improvement must be tested separately."
+}
